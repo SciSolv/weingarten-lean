@@ -3,7 +3,11 @@ Copyright (c) 2026 Daniel G. West. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Daniel G. West
 
-Ported 2026-07-12; namespace/name surgery only, proofs byte-identical; this copy is authoritative going forward.
+Ported 2026-07-12; namespace/name surgery only, proofs byte-identical. This
+material is intentionally duplicated in `yang-mills-lattice-lean`
+(`YangMills/HaarIntegration/`), which carries the lattice-gauge reading of the
+same declarations; the two copies are kept in step by that repository's
+`scripts/haar-drift-check.sh` gate.
 -/
 import Weingarten.Haar.HaarConstruction
 import Weingarten.Haar.SecondCountableShim
