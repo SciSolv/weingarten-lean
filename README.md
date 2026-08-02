@@ -4,7 +4,9 @@ A Lean 4 / Mathlib formalization of the algebraic foundations of **Weingarten ca
 
 Repository: [github.com/SciSolv/weingarten-lean](https://github.com/SciSolv/weingarten-lean)
 
-Every theorem here is machine-checked down to the logical axioms (the blueprint's five prose remarks — integral readings and one explicitly marked conjecture — carry no Lean proof obligation and are labeled as such). To the best of a careful (but finite) search, this is the first end-to-end, computer-verified account of this foundational layer in any proof assistant.
+Every theorem here is machine-checked down to the logical axioms (the blueprint's five prose remarks — integral readings and one explicitly marked conjecture — carry no Lean proof obligation and are labeled as such). No priority claim of any kind is made: the mathematics formalized here is classical, and this repository does not claim to be the first, only, or most complete formalization of anything. Related formalizations are credited in the bibliography, and pointers to earlier or parallel work are actively solicited (see [Attribution and bibliography corrections](#attribution-and-bibliography-corrections)).
+
+For a self-contained statement of exactly what is and is not proved here, see [`CLAIMS.md`](CLAIMS.md); for the pinned-toolchain build and the independent-verification recipe, including the axiom audit, see [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
 
 ## Build Instructions
 
